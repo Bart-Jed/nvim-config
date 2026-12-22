@@ -1,16 +1,30 @@
+--return {
+--    "folke/tokyonight.nvim",
+--    lazy = false,
+--    priority = 1000,
+--    config = function()
+--        require("tokyonight").setup({
+--            style = "moon",            -- "storm", "moon", "night" or "day"
+--            transparent = true,
+--            styles = {
+--                sidebars = "transparent",
+--                floats = "transparent",
+--            },
+--        })
+--        vim.cmd.colorscheme("tokyonight")
+--    end,
+--}
+
 return {
-    "folke/tokyonight.nvim",
+    "ellisonleao/gruvbox.nvim",
     lazy = false,
     priority = 1000,
     config = function()
-        require("tokyonight").setup({
-            style = "moon",            -- "storm", "moon", "night" or "day"
-            transparent = true,
-            styles = {
-                sidebars = "transparent",
-                floats = "transparent",
-            },
+        require("gruvbox").setup({
+            contrast = "hard",          -- "hard", "soft" or "" for default
+            transparent_mode = true,
         })
-        vim.cmd.colorscheme("tokyonight")
+        vim.o.background = "dark"
+        vim.cmd.colorscheme("gruvbox")
     end,
 }
